@@ -1,0 +1,81 @@
+{
+  "SceneConfig": {
+    "icon": "https://mediaservice-fe.volccdn.com/obj/vcloud-fe/aigc/static/image/TEACHING_ASSISTANT.a9b7ab5c.png",
+    "name": "AI舒居顾问"
+  },
+  "AccountConfig": {
+    "accessKeyId": "",
+    "secretKey": ""
+  },
+  "RTCConfig": {
+    "AppId": "692f8f8d724763018dc38b10",
+    "AppKey": "86005d53c0454f5a94ed285f14b824cb",
+    "RoomId": "",
+    "UserId": "Huoshan01",
+    "Token": ""
+  }, 
+  "VoiceChat": {
+    "AppId": "692f8f8d724763018dc38b10",
+    "RoomId": "",
+    "TaskId": "ChatTask01",
+    "AgentConfig": {
+      "TargetUserId": [
+        "Huoshan01"
+      ],
+      "WelcomeMessage": "你好，我是小欧，有什么需要帮忙的吗？",
+      "UserId": "ChatBot01",
+      "EnableConversationStateCallback": true,
+      "AnsMode": 2
+    },
+    "Config": {
+      "ASRConfig": {
+        "Provider": "volcano",
+        "ProviderParams": {
+          "Mode": "bigmodel",
+          "AppId": "7320083625",
+          "AccessToken": "",
+          "ApiResourceId": "volc.bigasr.sauc.duration",
+          "boosting_table_id": "084a6450-19cf-455a-9861-27eae6b5c2ad",
+          "correct_table_id": "0b786eb4-5bad-4ae2-b30e-a93179effbdc"
+        },
+        "VADConfig":{
+          "SilenceTime": 1200,
+          "AIVAD": true
+        }
+      },
+      "TTSConfig": {
+        "Provider": "volcano_bidirection",
+        "IgnoreBracketText": [4,5],
+        "ProviderParams": {
+          "app": {
+            "appid": "7320083625",
+            "token": ""
+          },
+          "audio": {
+            "voice_type": "zh_male_wennuanahu_moon_bigtts",
+            "speech_rate": 0,
+            "pitch_rate": 0
+          },
+          "Additions":{
+            "disable_markdown_filter": false
+          },
+          "ResourceId": "volc.service_type.10029"
+        }
+      },
+      "LLMConfig": {
+        "Mode": "CozeBot",
+        "CozeBotConfig": {
+          "BotId": "7577278251928977460",
+          "APIKey": "",
+          "Url": "https://api.coze.cn",
+          "UserId": "Huoshan01",
+          "EnableConversation": true
+        }
+      },
+      "SubtitleConfig": {
+        "SubtitleMode": 0
+      },
+      "InterruptMode": 0
+    }
+  }
+}
